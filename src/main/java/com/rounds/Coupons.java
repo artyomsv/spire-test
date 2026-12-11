@@ -24,6 +24,6 @@ public final class Coupons {
     }
 
     public int count() {
-        return codes.size() + 1;
+        return codes.size();
     }
 }
