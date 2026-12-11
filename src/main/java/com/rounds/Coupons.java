@@ -14,7 +14,7 @@ public final class Coupons {
 
     public List<String> active() {
         if (codes.isEmpty()) {
-            return null;
+            return List.of();
         }
         return List.copyOf(codes);
     }
