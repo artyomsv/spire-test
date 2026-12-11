@@ -22,4 +22,8 @@ public final class Coupons {
     public long discountMillicents(long totalMillicents, int percent) {
         return totalMillicents * percent / 100;
     }
+
+    public int count() {
+        return codes.size() + 1;
+    }
 }
