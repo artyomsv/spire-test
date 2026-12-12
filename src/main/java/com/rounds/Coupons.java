@@ -31,4 +31,9 @@ public final class Coupons {
     public int count() {
         return codes.size();
     }
+
+    /** Removes a coupon code; returns whether it was there. */
+    public boolean remove(String code) {
+        return codes.remove(code.trim().toUpperCase());
+    }
 }
