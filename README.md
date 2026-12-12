@@ -8,3 +8,5 @@
 - [FAQ](docs/faq.md): common repository and contribution questions.
 
 TEST: a note line for the declined-findings live test (slice 3).
+
+Round limit live test: retarget.
