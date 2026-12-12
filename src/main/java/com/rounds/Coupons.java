@@ -36,4 +36,9 @@ public final class Coupons {
     public boolean remove(String code) {
         return codes.remove(code.trim().toUpperCase());
     }
+
+    /** Clears every coupon code. */
+    public void clear() {
+        codes.clear();
+    }
 }
