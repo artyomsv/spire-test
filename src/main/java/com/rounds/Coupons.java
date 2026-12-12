@@ -23,6 +23,11 @@ public final class Coupons {
         return totalMillicents * percent / 100;
     }
 
+    /** Whether the coupon {@code code} was added. */
+    public boolean has(String code) {
+        return codes.contains(code);
+    }
+
     public int count() {
         return codes.size();
     }
