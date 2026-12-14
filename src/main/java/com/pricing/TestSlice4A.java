@@ -11,7 +11,7 @@ public final class TestSlice4A {
     /** The sum of all line prices, in cents. */
     public static int total(List<Integer> cents) {
         int sum = 0;
-        for (int i = 0; i <= cents.size(); i++) {
+        for (int i = 0; i < cents.size(); i++) {
             sum += cents.get(i);
         }
         return sum;
