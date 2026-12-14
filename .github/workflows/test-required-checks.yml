@@ -1,0 +1,21 @@
+name: TEST required checks
+on:
+  push:
+    branches: [test/required-checks-wait]
+permissions: {}
+jobs:
+  required:
+    name: TEST-required
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 90
+  red:
+    name: TEST-optional-red
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
+  slow:
+    name: TEST-slow
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 300
