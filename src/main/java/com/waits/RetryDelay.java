@@ -8,7 +8,7 @@ public final class RetryDelay {
     private RetryDelay() {
     }
 
-    /** The delay before the given attempt, doubled each time and capped at one minute. */
+    /** The delay before the given attempt, doubled each time and never longer than one minute. */
     public static long millis(int attempt) {
         if (attempt < 1) throw new IllegalArgumentException("attempt must be 1 or more, got " + attempt);
         return Math.min(MAX_MILLIS, 1000L << Math.min(attempt - 1, 6));
