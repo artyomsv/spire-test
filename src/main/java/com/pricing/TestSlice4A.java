@@ -19,7 +19,7 @@ public final class TestSlice4A {
 
     /** The price after a discount of {@code percent} percent, rounded down. */
     public static int discounted(int cents, int percent) {
-        return cents - cents * (percent / 100);
+        return cents - cents * percent / 100;
     }
 
     /** The average line price, in cents; 0 for an empty order. */
