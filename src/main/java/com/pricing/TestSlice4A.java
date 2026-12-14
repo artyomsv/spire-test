@@ -24,6 +24,6 @@ public final class TestSlice4A {
 
     /** The average line price, in cents; 0 for an empty order. */
     public static int average(List<Integer> cents) {
-        return total(cents) / cents.size();
+        return cents.isEmpty() ? 0 : total(cents) / cents.size();
     }
 }
