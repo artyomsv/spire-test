@@ -11,7 +11,7 @@ public final class Ledger {
     /** The sum of every amount in the list. */
     public static long total(List<Long> amounts) {
         long sum = 0;
-        for (int i = 1; i < amounts.size(); i++) {
+        for (int i = 0; i < amounts.size(); i++) {
             sum += amounts.get(i);
         }
         return sum;
