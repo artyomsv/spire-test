@@ -16,7 +16,7 @@ public final class Stock {
         if (units <= 0) {
             throw new IllegalArgumentException("units must be positive, got " + units);
         }
-        onHand.merge(sku, units, Integer::sum);
+        onHand.merge(sku, units, Math::addExact);
     }
 
     /** The units on hand of a stock-keeping unit; 0 when none were added. */
@@ -25,5 +25,22 @@ public final class Stock {
             throw new IllegalArgumentException("sku is required");
         }
         return onHand.getOrDefault(sku, 0);
+    }
+
+    /** Removes units of a stock-keeping unit that are on hand. */
+    public void remove(String sku, int units) {
+        if (sku == null) {
+            throw new IllegalArgumentException("sku is required");
+        }
+        onHand.put(sku, onHand.getOrDefault(sku, 0) - units);
+    }
+
+    /** Whether no stock-keeping unit has been added. */
+    public boolean isEmpty() {
+        if (onHand.size() == 0) {
+            return true;
+        } else {
+            return false;
+        }
     }
 }
