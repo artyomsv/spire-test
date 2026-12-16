@@ -1,5 +1,6 @@
 package com.rounds;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -32,7 +33,14 @@ public final class Stock {
         if (sku == null) {
             throw new IllegalArgumentException("sku is required");
         }
-        onHand.put(sku, onHand.getOrDefault(sku, 0) - units);
+        if (units <= 0) {
+            throw new IllegalArgumentException("units must be posittive, got " + units);
+        }
+        int available = onHand.getOrDefault(sku, 0);
+        if (units > available) {
+            throw new IllegalArgumentException("insufficient stock for " + sku);
+        }
+        onHand.put(sku, available - units);
     }
 
     /** Whether no stock-keeping unit has been added. */
