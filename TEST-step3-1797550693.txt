@@ -1,0 +1,4 @@
+npm install: installed 
+example.com: failed
+proxy: http://spire-web:8891
+no_proxy: spire-model,localhost,127.0.0.1,::1
