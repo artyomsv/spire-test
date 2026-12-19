@@ -1,0 +1,4 @@
+npm install: failed EAI_AGAIN
+example.com: failed
+proxy: none
+no_proxy: none
