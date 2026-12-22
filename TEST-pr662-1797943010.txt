@@ -1,0 +1,6 @@
+npm pack through the proxy: is-number-7.0.0.tgz 3730 bytes
+registry.npmjs.org with no proxy: failed EAI_AGAIN
+GET spire-model /v1/models with a placeholder: 200
+HTTPS_PROXY: http://spire-web:8891  NO_PROXY: spire-model,localhost,127.0.0.1,::1
+variable names: CODEX_QUIET_MODE HOME HOSTNAME HTTPS_PROXY HTTP_PROXY NODE_VERSION NO_PROXY OLDPWD PATH PWD SPIRE_ARTIFACT SPIRE_BASE_COMMIT SPIRE_HANDOFF SPIRE_MODEL_PLACEHOLDER SPIRE_STEP_SUMMARY SPIRE_SUMMARY SPIRE_WORKSPACE YARN_VERSION http_proxy https_proxy no_proxy
+a value looks like a real key: false
