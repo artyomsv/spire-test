@@ -1,3 +1,3 @@
 # TEST conflict file
 
-Colour: blue (matte, washable)
+Colour: blue (matte, washable, thick)
