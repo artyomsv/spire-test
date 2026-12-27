@@ -1,0 +1,1 @@
+TEST file open of the lost close proof
