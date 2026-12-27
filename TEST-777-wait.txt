@@ -1,0 +1,1 @@
+TEST file wait of the lost close proof
